@@ -2,20 +2,20 @@
   "schema": "timeflight.catalog-update",
   "version": 1,
   "readerSchema": 1,
-  "snapshotId": "c728b123126e0e90f292eba5a8910e942e4134594a95a546aa87adf69e849c2a",
-  "dataVersion": "v76r12-tokikuri-day2-20261213",
-  "pwaRelease": "tf-188761b17825b02b1919",
+  "snapshotId": "f73a714b5ab299020e2711e7eeaac5f32bb5afb058bb013c2ff3f3aefb2bdec4",
+  "dataVersion": "v76r13-tokikuri-title-20261213",
+  "pwaRelease": "tf-217e02e5a0b6b1779c99",
   "codec": "timeline-shape-table-v1",
   "manifest": {
-    "path": "data-manifest.6d810abce38a.json",
-    "sha256": "6d810abce38a97b0708f672f447a2f84789932ee1412a50c958ca389d2e5be08",
-    "bytes": 1355
+    "path": "data-manifest.1258f0ccaef1.json",
+    "sha256": "1258f0ccaef1671325592f7cb3cb334316d03fba4d926b236d9f45f65ba13734",
+    "bytes": 1356
   },
   "parts": [
     {
-      "path": "data/core.552a3b90a1ff.json",
-      "sha256": "552a3b90a1ffec874ffef39cc16fa2211d47eb5d8623c57a45aff6607f320a6b",
-      "bytes": 2445510,
+      "path": "data/core.2dc5af3c2553.json",
+      "sha256": "2dc5af3c2553b2d10e7142b2cc936c7fe6efb54c74da03465dcda5e02288c900",
+      "bytes": 2445688,
       "codec": "timeline-shape-table-v1",
       "role": "core"
     },
@@ -27,9 +27,9 @@
       "role": "details"
     },
     {
-      "path": "data/live.ac939b6fce6c.json",
-      "sha256": "ac939b6fce6c30a17e07500f99657c37b6418cf49875fc99a5a12427d905344f",
-      "bytes": 1253239,
+      "path": "data/live.1455c55364aa.json",
+      "sha256": "1455c55364aa2cb769a2663ff99d2e17d3ec7eaeb3da8c03292185dcd5e311da",
+      "bytes": 1254202,
       "codec": "timeline-shape-table-v1",
       "role": "records",
       "kind": "live",
