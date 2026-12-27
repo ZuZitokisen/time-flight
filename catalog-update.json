@@ -2,20 +2,20 @@
   "schema": "timeflight.catalog-update",
   "version": 1,
   "readerSchema": 1,
-  "snapshotId": "6e281a1208e331d17bcecebda7cebdaf8b1ac7a9f966e00f634c380d4b87667f",
-  "dataVersion": "v76r15-blog-20261226",
-  "pwaRelease": "tf-7a3e5d47071bb59d7e4a",
+  "snapshotId": "d909e5470509849268769bc32d14ccbd3160b8eabf9ca6ba9e435d3a3ca79dac",
+  "dataVersion": "v76r16-cdj-20261227-provisional",
+  "pwaRelease": "tf-f961df0b35aef357d56d",
   "codec": "timeline-shape-table-v1",
   "manifest": {
-    "path": "data-manifest.244930271107.json",
-    "sha256": "244930271107681ce0a5b86f088879c4d01f0e25d3008f158095329f6800512f",
-    "bytes": 1346
+    "path": "data-manifest.a937001a92b5.json",
+    "sha256": "a937001a92b5072a601c2b3f0d915807d82c9a0add90365f8514dfe982e4b7b8",
+    "bytes": 1357
   },
   "parts": [
     {
-      "path": "data/core.53a3ada649d0.json",
-      "sha256": "53a3ada649d04ade55a5142ec76190d648edf88cb7ecf2bab73a357c5e3c99d5",
-      "bytes": 3516297,
+      "path": "data/core.ae449387fdcf.json",
+      "sha256": "ae449387fdcf09f9223aa11aafc426fe1804e38040db6750741344716cb653db",
+      "bytes": 3516807,
       "codec": "timeline-shape-table-v1",
       "role": "core"
     },
@@ -27,13 +27,13 @@
       "role": "details"
     },
     {
-      "path": "data/live.1455c55364aa.json",
-      "sha256": "1455c55364aa2cb769a2663ff99d2e17d3ec7eaeb3da8c03292185dcd5e311da",
-      "bytes": 1254202,
+      "path": "data/live.fb4667ebc286.json",
+      "sha256": "fb4667ebc286a993b3753f4fccb588fe937226c77cdebe86e8782eb2f0a85208",
+      "bytes": 1256876,
       "codec": "timeline-shape-table-v1",
       "role": "records",
       "kind": "live",
-      "count": 690
+      "count": 691
     },
     {
       "path": "data/blog-2013.46b71da9dd00.json",
@@ -171,6 +171,6 @@
       "count": 58
     }
   ],
-  "recordCount": 10948,
+  "recordCount": 10949,
   "audience": "public"
 }
