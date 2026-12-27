@@ -2,20 +2,20 @@
   "schema": "timeflight.catalog-update",
   "version": 1,
   "readerSchema": 1,
-  "snapshotId": "d909e5470509849268769bc32d14ccbd3160b8eabf9ca6ba9e435d3a3ca79dac",
-  "dataVersion": "v76r16-cdj-20261227-provisional",
-  "pwaRelease": "tf-f961df0b35aef357d56d",
+  "snapshotId": "2e91b10e36da9fafa937cf2b6e770c279dff780586b6ffcf0d7e22f87cbf1161",
+  "dataVersion": "v76r16-cdj-20261227-official",
+  "pwaRelease": "tf-d24a7d212e9a01461e43",
   "codec": "timeline-shape-table-v1",
   "manifest": {
-    "path": "data-manifest.a937001a92b5.json",
-    "sha256": "a937001a92b5072a601c2b3f0d915807d82c9a0add90365f8514dfe982e4b7b8",
-    "bytes": 1357
+    "path": "data-manifest.8f217f62a50f.json",
+    "sha256": "8f217f62a50f8fb606d1195ee5111f44fc682db6cc5766beaf9649c84d3ec2dd",
+    "bytes": 1354
   },
   "parts": [
     {
-      "path": "data/core.ae449387fdcf.json",
-      "sha256": "ae449387fdcf09f9223aa11aafc426fe1804e38040db6750741344716cb653db",
-      "bytes": 3516807,
+      "path": "data/core.0bcd028d62b4.json",
+      "sha256": "0bcd028d62b4345f0509ad72d0a4cbc9a97a85755f65504649443f638ce1939e",
+      "bytes": 3516861,
       "codec": "timeline-shape-table-v1",
       "role": "core"
     },
@@ -27,9 +27,9 @@
       "role": "details"
     },
     {
-      "path": "data/live.fb4667ebc286.json",
-      "sha256": "fb4667ebc286a993b3753f4fccb588fe937226c77cdebe86e8782eb2f0a85208",
-      "bytes": 1256876,
+      "path": "data/live.92f75665c84b.json",
+      "sha256": "92f75665c84b093d9695e255b622e8f5eaf769f75afc7bb51b469633c8fcb6eb",
+      "bytes": 1257322,
       "codec": "timeline-shape-table-v1",
       "role": "records",
       "kind": "live",
